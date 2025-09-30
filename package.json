@@ -1,0 +1,20 @@
+{
+  "name": "sample-docker-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js app for Docker benchmarking",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": ["docker", "nodejs", "benchmark", "digitalocean"],
+  "author": "benchmark",
+  "license": "MIT"
+}
+
